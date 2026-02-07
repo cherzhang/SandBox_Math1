@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ontario Math Practice - Grades 1-8</title>
+    <meta name="description"
+        content="Free math practice worksheets for Ontario students from Grade 1 to Grade 8. Generate worksheets with 20 questions aligned to Ontario curriculum.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🧮</span>
+                <h1>Ontario Math Practice</h1>
+            </div>
+            <p class="subtitle">Fun math worksheets for Grades 1-8</p>
+        </header>
+
+        <main class="main-content">
+            <section class="controls">
+                <div class="control-group">
+                    <label for="grade-select">
+                        <span class="label-icon">📚</span>
+                        Select Your Grade
+                    </label>
+                    <select id="grade-select">
+                        <option value="1">Grade 1</option>
+                        <option value="2">Grade 2</option>
+                        <option value="3">Grade 3</option>
+                        <option value="4">Grade 4</option>
+                        <option value="5">Grade 5</option>
+                        <option value="6">Grade 6</option>
+                        <option value="7">Grade 7</option>
+                        <option value="8">Grade 8</option>
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="topic-select">
+                        <span class="label-icon">🎯</span>
+                        Choose Topic
+                    </label>
+                    <select id="topic-select">
+                        <!-- Options populated by JavaScript based on grade -->
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label for="difficulty-select">
+                        <span class="label-icon">💪</span>
+                        Difficulty Level
+                    </label>
+                    <select id="difficulty-select">
+                        <option value="easy">😊 Easy</option>
+                        <option value="medium" selected>🤔 Medium</option>
+                        <option value="difficult">🔥 Difficult</option>
+                    </select>
+                </div>
+
+                <div class="button-group">
+                    <button id="generate-btn" class="btn btn-primary">
+                        <span class="btn-icon">✨</span>
+                        Generate Worksheet
+                    </button>
+                    <button id="show-answers-btn" class="btn btn-secondary" disabled>
+                        <span class="btn-icon">👁️</span>
+                        <span id="answers-btn-text">Show Answers</span>
+                    </button>
+                    <button id="print-btn" class="btn btn-outline" disabled>
+                        <span class="btn-icon">🖨️</span>
+                        Print Worksheet
+                    </button>
+                </div>
+            </section>
+
+            <section id="worksheet-container" class="worksheet-container hidden">
+                <div class="worksheet-header">
+                    <h2 id="worksheet-title">Math Worksheet</h2>
+                    <p id="worksheet-info" class="worksheet-info"></p>
+                    <div class="student-info">
+                        <div class="info-field">
+                            <label>Name:</label>
+                            <span class="line"></span>
+                        </div>
+                        <div class="info-field">
+                            <label>Date:</label>
+                            <span class="line"></span>
+                        </div>
+                        <div class="info-field score-display">
+                            <label>Score:</label>
+                            <span id="current-score" class="score-value">0</span>
+                            <span>/20</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="questions-grid" class="questions-grid">
+                    <!-- Questions will be generated here -->
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>🍁 Aligned with Ontario Math Curriculum</p>
+            <p>Practice makes progress! 🌟</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
